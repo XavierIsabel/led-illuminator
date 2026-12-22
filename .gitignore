@@ -1,0 +1,19 @@
+# ESP-IDF
+firmware/build/
+firmware/sdkconfig.old
+firmware/managed_components/
+firmware/dependencies.lock
+
+# KiCad
+*-backups/
+fp-info-cache
+*.lck
+~*
+\#auto_saved_files\#
+_autosave-*
+*.bak
+*.kicad_prl
+
+# Editors and OS
+.vscode/
+.DS_Store
