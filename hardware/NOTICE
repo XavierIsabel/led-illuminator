@@ -8,7 +8,10 @@ INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
 PARTICULAR PURPOSE. Please see the CERN-OHL-P v2 for applicable conditions.
 
 Third-party files keep their own terms and are not covered by this licence:
-- documentation/*.pdf (manufacturer datasheets and reference schematics);
-- ESP32-WROVER-E-N4R8.step (Espressif module 3D model);
+- 3d/ESP32-WROVER-E-N4R8.step (3D model of the Espressif module);
 - vendor footprints and symbols in custom_footprints.pretty/ and
   custom_symbols.kicad_sym that were downloaded from part libraries.
+
+Datasheets are not included. documentation/datasheets.md links to the
+manufacturers' own copies. Other 3D models come from the KiCad library
+(${KICAD9_3DMODEL_DIR}) and are not part of this repository.
