@@ -1,0 +1,68 @@
+﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
+91.0,-120.0,0.0,top,,,,,,tht
+97.4,-120.0,0.0,top,,,,,,tht
+93.4,-120.0,0.0,top,,,,,,tht
+91.8,-120.0,0.0,top,,,,,,tht
+95.0,-120.0,0.0,top,,,,,,tht
+99.0,-120.0,0.0,top,,,,,,tht
+94.2,-120.0,0.0,top,,,,,,tht
+92.6,-120.0,0.0,top,,,,,,tht
+98.2,-120.0,0.0,top,,,,,,tht
+96.6,-120.0,0.0,top,,,,,,tht
+95.8,-120.0,0.0,top,,,,,,tht
+116.5,-96.5,-90.0,bottom,C14,,,C_0603_1608Metric,0.1uF,smt
+118.9,-92.3,0.0,bottom,C15,,,C_0603_1608Metric,0.1uF,smt
+72.275,-99.1,0.0,top,C17,,,C_1210_3225Metric,22uF/25V XR7 (10%),smt
+78.5,-101.7,0.0,top,C18,,,C_0603_1608Metric,0.1uF,smt
+77.7,-108.2,180.0,top,C19,,,C_1210_3225Metric,22uF/25V XR7 (10%),smt
+102.0,-89.8,90.0,top,C2,,,C_0603_1608Metric,22uF/10V (20%),smt
+77.7,-111.4,180.0,top,C20,,,C_1210_3225Metric,22uF/25V XR7 (10%),smt
+79.0,-85.9,180.0,top,C23,,,C_0603_1608Metric,0.1uF,smt
+80.7,-91.9,180.0,top,C24,,,C_1210_3225Metric,22uF,smt
+83.2025,-83.49,180.0,bottom,C25,,,C_0603_1608Metric,1uF,smt
+86.3025,-83.49,180.0,bottom,C26,,,C_0603_1608Metric,1uF,smt
+103.5,-89.9,90.0,top,C3,,,C_0603_1608Metric,0.1uF/50V (10%),smt
+105.0,-92.8,-90.0,bottom,C4,,,C_0603_1608Metric,0.1uF/50V (10%),smt
+76.1,-91.9,0.0,top,C5,,,C_1210_3225Metric,22uF,smt
+80.7,-95.1,180.0,top,C6,,,C_1210_3225Metric,22uF,smt
+88.1,-99.6,180.0,bottom,C8,,,C_0603_1608Metric,4.7uF/6.3V (10%),smt
+88.1,-98.1,180.0,bottom,C9,,,C_0603_1608Metric,0.1uF/50V (10%),smt
+75.7,-82.9,0.0,top,CR1,,,DO-214AASMB_J-BEND_LTF,SMBJ15A,smt
+66.9875,-82.4,0.0,top,D1,,,LED_0603_1608Metric,LED,smt
+73.3,-95.5,0.0,bottom,D3,,,D_SOD-923,ESD9B5.0ST5G,smt
+75.1,-95.5,180.0,bottom,D4,,,D_SOD-923,ESD9B5.0ST5G,smt
+76.5,-97.1,90.0,top,D5,,,D_SMA,40V 3A,smt
+67.0,-89.0,-90.0,top,J1,,,GCT_USB4085-GF-A_REVB,USB4085-GF-A_REVB,tht
+82.55,-115.5,0.0,top,J2,,,JST_B2B-PH-K-S,B2B-PH-K-S,tht
+97.64,-115.9,-90.0,top,J3,,,PinHeader_1x03_P2.54mm_Vertical,Conn_01x03_Pin,tht
+92.46,-121.7,90.0,top,J4,,,PinHeader_1x03_P2.54mm_Vertical,Conn_01x03_Pin,tht
+83.9,-86.9,180.0,top,L3,,,IND_BOURNS_SRN6045,SRN6045-3R3Y,smt
+86.0,-104.7,-90.0,top,L4,,,L_Bourns_SRP1038C_10.0x10.0mm,47 uH 4.0A 87m,smt
+102.59,-95.2875,0.0,bottom,Q1,,,TRANS_SS8050-G,SS8050-G,smt
+98.69,-95.35,180.0,bottom,Q2,,,TRANS_SS8050-G,SS8050-G,smt
+94.22,-125.185,180.0,top,Q3,,,TRANS_TEMT6000X01,TEMT6000X01,smt
+86.6,-93.4,0.0,bottom,R1,,,R_0603_1608Metric,2K,smt
+100.7,-92.4,180.0,bottom,R10,,,R_0603_1608Metric,10K (5%),smt
+96.9,-127.31,180.0,top,R11,,,R_0603_1608Metric,10K (5%),smt
+102.0,-92.8,-90.0,top,R12,,,R_0603_1608Metric,10K (5%),smt
+107.0,-92.8,90.0,bottom,R2,,,R_0603_1608Metric,10K (5%),smt
+68.2,-102.2,90.0,top,R28,,,R_0603_1608Metric,20K,smt
+68.2,-105.2,90.0,top,R29,,,R_0603_1608Metric,100K,smt
+87.1375,-88.45,-90.0,bottom,R3,,,R_0603_1608Metric,5.1K,smt
+70.775,-107.4,0.0,top,R30,,,R_0603_1608Metric,2K,smt
+103.2,-99.525,90.0,top,R31,,,R_0603_1608Metric,10K,smt
+78.5,-103.3,180.0,top,R32,,,R_0603_1608Metric,10,smt
+88.1375,-85.95,0.0,bottom,R35,,,R_0603_1608Metric,5.1K,smt
+73.775,-107.4,0.0,top,R36,,,R_0603_1608Metric,30K,smt
+107.5,-103.9,-90.0,bottom,R37,,,R_0603_1608Metric,10K,smt
+86.6,-94.9,0.0,bottom,R6,,,R_0603_1608Metric,2K (5%),smt
+71.475,-109.6,180.0,top,R7,,,R_1206_3216Metric,200m,smt
+70.2,-82.4,180.0,top,R8,,,R_0603_1608Metric,5.1K,smt
+100.7,-98.1,0.0,bottom,R9,,,R_0603_1608Metric,10K (5%),smt
+103.6,-94.5,-90.0,top,TH2,,,R_0603_1608Metric,NTC,smt
+114.35,-97.31,0.0,top,U1,,,XCVR_ESP32-WROVER-E-N4R8,ESP32-WROVER-E-N4R8,smt
+90.965,-94.64,90.0,bottom,U2,,,QFN50P400X400X80-25N,CP2102N-A02-GQFN24R,smt
+118.9,-95.0,90.0,bottom,U4,,,LGA-14L_2P5X3X0P86_STM,LSM6DSOTR,smt
+73.0638,-103.695,0.0,top,U6,,,SOIC-8EP_MP24833-A_MNP,MP24833-AGN-Z,smt
+83.7125,-86.9,180.0,bottom,U7,,,QFN-24-1EP_4x4mm_P0.5mm_EP2.75x2.75mm,CYPD3177-24LQ,smt
+78.3,-88.6,0.0,top,U8,,,TSOT-23-6,AP63203WU,smt
