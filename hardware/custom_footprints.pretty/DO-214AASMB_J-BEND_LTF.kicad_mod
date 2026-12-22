@@ -361,15 +361,15 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/SMBJ15A.step"
-		(offset
-			(xyz 0 0 0)
+	(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMB.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )

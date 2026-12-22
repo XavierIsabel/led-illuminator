@@ -197,15 +197,15 @@
 		(uuid "1abec063-2bbe-4943-9d7a-f67c7fb788f5")
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/AO3400A/AO3400A.step"
-		(offset
-			(xyz 0 0 0)
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )

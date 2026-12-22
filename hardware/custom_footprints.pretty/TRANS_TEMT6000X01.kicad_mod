@@ -214,15 +214,4 @@
 		(uuid "dec8bc14-e140-452d-86ed-9eb69ffe0d5a")
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/TEMT6000X01/TEMT6000X01.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )

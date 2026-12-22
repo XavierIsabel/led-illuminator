@@ -444,15 +444,15 @@
 		(uuid "39eb0524-e9c2-4be4-b0da-14cf37143e9a")
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/CP2102N-A02-GQFN24R.step"
-		(offset
-			(xyz 0 0 0)
+	(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )

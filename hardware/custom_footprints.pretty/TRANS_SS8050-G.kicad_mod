@@ -214,15 +214,15 @@
 		(uuid "b1cdc21e-265d-43cb-81e3-5cc2dbb717cc")
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/SS8050_G/SS8050-G.step"
-		(offset
-			(xyz 0 0 0)
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )

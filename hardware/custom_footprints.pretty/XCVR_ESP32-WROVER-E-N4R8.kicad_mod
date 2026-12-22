@@ -717,7 +717,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/ESP32-WROVER-E-N4R8.step"
+	(model "${KIPRJMOD}/3d/ESP32-WROVER-E-N4R8.step"
 		(offset
 			(xyz 0 0 0)
 		)

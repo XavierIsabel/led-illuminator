@@ -211,15 +211,15 @@
 		(uuid "23907126-c033-45ba-bc87-2b7b7a099a3b")
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/B2B_PH_K_S/B2B-PH-K-S.step"
-		(offset
-			(xyz 0 0 0)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical.step"
+			(offset
+				(xyz 1 -0.55 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )

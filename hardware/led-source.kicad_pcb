@@ -1669,7 +1669,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/ESP32-WROVER-E-N4R8.step"
+		(model "${KIPRJMOD}/3d/ESP32-WROVER-E-N4R8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2155,7 +2155,7 @@
 			(uuid "08c7d55d-8704-48c3-8f12-33424726ee4e")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/srn6045.stp"
+		(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRN6045TA.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2163,7 +2163,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -3520,7 +3520,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/SMBJ15A.step"
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMB.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3528,7 +3528,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -5064,17 +5064,6 @@
 			(uuid "e1a240f2-e5cd-4fcf-a989-0cdecf0848dd")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/TEMT6000X01/TEMT6000X01.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -90 -0 -0)
-			)
-		)
 	)
 	(footprint ""
 		(layer "F.Cu")
@@ -5370,15 +5359,15 @@
 			(uuid "1ddba220-e3ae-4ea3-bc57-e6cc14ef9734")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/B2B_PH_K_S/B2B-PH-K-S.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1 -0.55 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -10024,15 +10013,15 @@
 			(uuid "1ea5a913-c8fa-495a-9c65-8f9da80c1b63")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/USB4085_GF_A/USB4085-GF-A_REVB.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4085.step"
 			(offset
-				(xyz 0 0.3 0)
+				(xyz -2.975 4.36 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -11793,7 +11782,7 @@
 			(uuid "44c02363-9e61-4219-8a19-3c38c4a37c28")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/SS8050_G/SS8050-G.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11801,7 +11790,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -13204,7 +13193,7 @@
 			(uuid "f631854e-2294-448b-933f-beca69bf33ee")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/LSM6DSOTR (1)/LSM6DSOTR.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_LGA.3dshapes/LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13212,7 +13201,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -14470,7 +14459,7 @@
 			(uuid "90183c27-5483-412d-8be0-a9b8cb711547")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/SS8050_G/SS8050-G.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14478,7 +14467,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -15929,7 +15918,7 @@
 			(uuid "6c9943ac-287b-438b-a64f-dc89f4de41ab")
 		)
 		(embedded_fonts no)
-		(model "/home/x/Downloads/CP2102N-A02-GQFN24R.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15937,7 +15926,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -17006,7 +16995,7 @@
 			(uuid "46448e9a-8e45-4935-afb6-972534d6b8a6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.75x2.75mm.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step"
 			(offset
 				(xyz 0 0 0)
 			)

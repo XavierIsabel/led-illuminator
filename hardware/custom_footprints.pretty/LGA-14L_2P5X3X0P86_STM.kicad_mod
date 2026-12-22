@@ -1138,15 +1138,15 @@
 		(uuid "4193616d-338c-498f-9c30-20a4724be9dd")
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/LSM6DSOTR (1)/LSM6DSOTR.step"
-		(offset
-			(xyz 0 0 0)
+	(model "${KICAD9_3DMODEL_DIR}/Package_LGA.3dshapes/LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )

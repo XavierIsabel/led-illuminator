@@ -414,15 +414,15 @@
 		(uuid "72172e5e-e346-45bf-b345-8d44672e4e10")
 	)
 	(embedded_fonts no)
-	(model "/home/x/Downloads/USB4085_GF_A/USB4085-GF-A_REVB.step"
-		(offset
-			(xyz 0 0.3 0)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4085.step"
+			(offset
+				(xyz -2.975 4.36 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 )
