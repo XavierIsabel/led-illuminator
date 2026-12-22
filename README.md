@@ -106,6 +106,8 @@ The hardware opens in KiCad 9 or later from `hardware/led-source.kicad_pro`. `ha
 
 Boards were manufactured. They have not been tested yet, and nothing has been measured, so there are no figures here for stability, drift or current accuracy. The firmware has not yet run on a board. The image at the top is a KiCad render, not a photo.
 
+The firmware was built in 2026 with AI coding agents.
+
 The 3D models in the renders come from the KiCad library, matched pad for pad to each footprint. Two parts have no official model. The 47 µH inductor (L4) is shown with a similar Bourns model in the renders only, and the light sensor has none.
 
 ## Structure
