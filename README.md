@@ -1,4 +1,6 @@
-# led-illuminator
+# Can a light source hold itself steady?
+
+`led-illuminator`
 
 ![3D render of the board, with the USB-C input on the left, the LED driver in the middle, the ESP32 module on the right and the light-sensor tab at the bottom](docs/board-3d.png)
 
