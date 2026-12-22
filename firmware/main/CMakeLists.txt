@@ -1,0 +1,31 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "drv/drv_adc.c"
+        "drv/drv_dac.c"
+        "drv/drv_i2c.c"
+        "drv/drv_lsm6dso.c"
+        "drv/drv_therm.c"
+        "app/app_thermal.c"
+        "app/app_brightness.c"
+        "app/app_imu.c"
+        "app/app_ctrl.c"
+        "ble/ble_nus.c"
+        "ble/ble_proto.c"
+        "util/util_nvs.c"
+        "util/util_ringbuf.c"
+    INCLUDE_DIRS
+        "."
+        "drv"
+        "app"
+        "ble"
+        "util"
+    REQUIRES
+        driver
+        esp_adc
+        esp_timer
+        nvs_flash
+        bt
+        freertos
+        log
+)
